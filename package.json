@@ -1,0 +1,14 @@
+{
+  "name": "rifadao-monorepo",
+  "private": true,
+  "scripts": {
+    "typecheck": "pnpm --filter @workspace/rifa-dapp run typecheck",
+    "build": "pnpm --filter @workspace/rifa-dapp run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

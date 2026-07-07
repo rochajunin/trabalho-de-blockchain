@@ -1,0 +1,27 @@
+kind = "slides"
+previewPath = "/dao-slides/"
+title = "Slides DAO — Grupo 05"
+version = "1.0.0"
+id = "artifacts/dao-slides"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/dao-slides/" ]
+localPort = 19070
+
+[services.development]
+run = "pnpm --filter @workspace/dao-slides run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dao-slides", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/dao-slides/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19070"
+BASE_PATH = "/dao-slides/"

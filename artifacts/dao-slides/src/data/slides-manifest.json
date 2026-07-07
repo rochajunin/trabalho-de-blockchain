@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a1000001-0000-0000-0000-000000000001",
+    "position": 1,
+    "filepath": "src/pages/slides/Slide01Capa.tsx",
+    "title": "Capa",
+    "description": "Slide de abertura com título e membros do Grupo 05",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000002",
+    "position": 2,
+    "filepath": "src/pages/slides/Slide02Contexto.tsx",
+    "title": "Contexto e Problema",
+    "description": "O problema da centralização em organizações tradicionais",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000003",
+    "position": 3,
+    "filepath": "src/pages/slides/Slide03Solucao.tsx",
+    "title": "A Solução — DApp + DAO",
+    "description": "Como o sistema de votação descentralizado funciona em 4 etapas",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000004",
+    "position": 4,
+    "filepath": "src/pages/slides/Slide04Governanca.tsx",
+    "title": "Modelo de Governança",
+    "description": "Tokens ERC-20, prazo de 7 dias e aprovação por maioria simples",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000005",
+    "position": 5,
+    "filepath": "src/pages/slides/Slide05Arquitetura.tsx",
+    "title": "Arquitetura Técnica",
+    "description": "Stack: Solidity, OpenZeppelin, Hardhat, Ethers.js, Alchemy, Sepolia",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000006",
+    "position": 6,
+    "filepath": "src/pages/slides/Slide06Contrato.tsx",
+    "title": "Análise do Smart Contract",
+    "description": "Código Solidity com syntax highlighting e anotações dos mecanismos anti-fraude",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000007",
+    "position": 7,
+    "filepath": "src/pages/slides/Slide07Beneficios.tsx",
+    "title": "Benefícios da Descentralização",
+    "description": "Transparência, segurança, imutabilidade e descentralização",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000008",
+    "position": 8,
+    "filepath": "src/pages/slides/Slide08Demo.tsx",
+    "title": "Demonstração ao Vivo",
+    "description": "Slide de transição para a demonstração prática na Sepolia Testnet",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1000001-0000-0000-0000-000000000009",
+    "position": 9,
+    "filepath": "src/pages/slides/Slide09QA.tsx",
+    "title": "Perguntas e Respostas",
+    "description": "Sessão de dúvidas com 4 perguntas-guia sobre o sistema de votação",
+    "speakerNotes": ""
+  }
+]

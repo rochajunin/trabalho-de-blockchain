@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "4zN-4mGJDnswfmQyzC8bV"
+uri = "file://.local/outputs/blockchain-zip.pptx"
+type = "slides"
+title = "blockchain.zip.pptx"
